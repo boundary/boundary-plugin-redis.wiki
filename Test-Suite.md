@@ -5,7 +5,11 @@
 2. Run `redis-benchmark`
 3. Verify output on dashboard
 
-## Auth Test
+## Auth Not Configured
+1. Configure plugin with defaults
+2. Verify that an event is raised about AUTH not being configured.
+
+## Auth
 1. Configure plugin to connect to port 6380
 2. Configuration plugin to use password `boundary123`
 3. Run `redis-benchmark`
