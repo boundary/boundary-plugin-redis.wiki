@@ -1,13 +1,22 @@
 # Boundary Plugin for Redis Test Suite
 
 ## Simple Test
-1. Start virtual machine
+1. Configure plugin with defaults
 2. Run `redis-benchmark`
 3. Verify output on dashboard
 
 ## Auth Test
-1. Start virual machine
-2. Configure plugin to connect to port 6380
-3. Configuration plugin to use password `boundary123`
-4. Run `redis-benchmark`
-5. Verify output
+1. Configure plugin to connect to port 6380
+2. Configuration plugin to use password `boundary123`
+3. Run `redis-benchmark`
+4. Verify output
+
+## Bad Password Test
+1. Configure plugin to connect to port 6380
+2. Configuration plugin to use password `foo123`
+3. Verify that an event is raised about bad password
+
+## Connection Refused Raises Event
+1. Configure plugin with defaults
+2. Stop redis instance
+3. Observe event that indicates that the plugin is unable to connect to redis instance
