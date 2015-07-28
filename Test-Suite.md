@@ -22,7 +22,7 @@ and the following versions of Redis:
 
 ## Auth Not Configured
 1. Configure plugin with defaults
-2. Verify that an event is raised about AUTH not being configured.
+2. Verify that an event is raised about AUTH not being configured (*Client sent AUTH, but no password is set*)
 
 ## Auth
 1. Configure plugin to connect to port 6380
