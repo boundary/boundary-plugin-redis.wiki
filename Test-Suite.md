@@ -1,6 +1,6 @@
 # Boundary Plugin for Redis Test Suite
 
-# Test Matric
+# Test Matrix
 
 Validate the tests below on the following platforms:
 
